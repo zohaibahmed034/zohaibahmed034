@@ -73,7 +73,7 @@ I’m **Zohaib Ahmed**, currently working as a **Devops & Cloud Architect**. I a
     border-radius: 12px;
     width: 760px;
     text-align: center;
-    background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.005));
+    background: linear-gradient(180deg, rgba(255,555,255,0.015), rgba(255,255,255,0.005));
     box-shadow: 0 8px 30px rgba(0,0,0,0.55), 0 0 30px rgba(255,0,102,0.06);
     border: 1px solid rgba(255,255,255,0.02);
   ">
